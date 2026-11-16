@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 I am a fifth-year PhD student at the [Artificial Intelligence Department, Renmin University of China (RUC)](http://ai.ruc.edu.cn/).
-I am advised by Prof. [Zihe Wang](http://ai.ruc.edu.cn/academicfaculty/szdwn/wzh/index.htm).
+I am advised by Prof. [Zihe Wang](https://hertziszihe.github.io/).
 Previously, I was an undergraduate student in computer science at [Central South University (CSU)](https://cse.csu.edu.cn/).
 
 Broadly, I am interested in decision-making problems at the intersection of computer science, economics, and operations research.
@@ -40,4 +40,4 @@ I will be on the job market later this year and am seeking postdoctoral opportun
 
 # Coauthors
 
-I feel honored to work with the following coauthors, listed in order of first collaboration: [Zihe Wang](http://ai.ruc.edu.cn/academicfaculty/szdwn/wzh/index.htm), [Wei Tang](https://wtang.org/), [Hu Fu](http://simecv.sufe.edu.cn/page.aspx?id=26), [Yingkai Li](https://yingkai-li.github.io/), [Boli Xu](https://www.bolixu.com/), [Jiahua Wu](https://wu-jiahua.github.io/), [Yanwei Sun](https://yanwei-sun.github.io/), and [Pinyan Lu](http://pinyanlu.com/).
+I feel honored to work with the following coauthors, listed in order of first collaboration: [Zihe Wang](https://hertziszihe.github.io/), [Wei Tang](https://wtang.org/), [Hu Fu](http://simecv.sufe.edu.cn/page.aspx?id=26), [Yingkai Li](https://yingkai-li.github.io/), [Boli Xu](https://www.bolixu.com/), [Jiahua Wu](https://wu-jiahua.github.io/), [Yanwei Sun](https://yanwei-sun.github.io/), and [Pinyan Lu](http://pinyanlu.com/).
